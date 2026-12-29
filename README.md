@@ -199,6 +199,10 @@ These are the endpoints the Resi Studio web app uses. Resi doesn't publish them 
 
 An event's stream profile isn't in the decoder data, so the server looks for it: profiles that worked before, then ones the event references, then every profile on the account. If that ever fails, copy the cues URL from your browser's developer tools (Studio → event → cues, Network tab) into **Settings → Advanced → Cue URL template**, with `{eventId}` in place of the event ID.
 
+## Support
+
+If it's saved you some time, you can [buy me a coffee](https://buymeacoffee.com/samandrsn). Never expected, always appreciated.
+
 ## License
 
 MIT. Not affiliated with or endorsed by Resi Media.
